@@ -58,7 +58,7 @@
 ![9](https://user-images.githubusercontent.com/62319865/77838836-bba44600-71a1-11ea-98ea-8950f0bec929.png)<br><br>
 Maka gunakan perintah **`git config –global user.email emailmu@gmail.com`** email disini berupa email yang didaftarkan pada github. <br> <br>
 ![9a](https://user-images.githubusercontent.com/62319865/77838837-bc3cdc80-71a1-11ea-8eed-417bf44ef99a.png)<br>
-9. Gunakan perintah **`git config –global user.name namamu`** nama disini berupa nama akun yang didaftarkan pada github. 
+9. Gunakan perintah **`git config –global user.name namamu`** nama disini berupa nama akun yang didaftarkan pada github. <br><br>
 ![10](https://user-images.githubusercontent.com/62319865/77838839-c1019080-71a1-11ea-89cb-849ff2256196.png)<br>
 10. Kemudian ulang git <br>**`commit -m “projek pertama”`**<br> <br>
 ![11](https://user-images.githubusercontent.com/62319865/77838853-decef580-71a1-11ea-8776-03bf594ac147.png)<br><br>
